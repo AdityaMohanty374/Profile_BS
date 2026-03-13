@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <title>Aditya Mohanty — Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#">AM<span class="dot">.</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-2 align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#details">Details</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#links">Links</a></li>
+        </ul>
+        <button id="theme-btn" class="btn btn-sm ms-3 theme-toggle" title="Toggle theme">
+          <i class="bi bi-moon-fill"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-section">
+    <div class="hero-bg-decor"></div>
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+
+        <div class="col-md-4 text-center" data-aos="fade-right">
+          <div class="avatar-wrapper mx-auto">
+            <img src="https://i.ibb.co/5g9GVm4N/IMG-5003-1.avif"
+                 class="avatar-img"
+                 width="200" alt="Aditya Mohanty">
+            <div class="avatar-ring"></div>
+          </div>
+        </div>
+
+        <div class="col-md-8" data-aos="fade-left">
+          <p id="currentTime" class="time-badge mb-2"><i class="bi bi-clock me-1"></i><span id="timeText"></span></p>
+          <h1 class="hero-name">Aditya <span class="accent-name">Mohanty</span></h1>
+          <p class="hero-subtitle">I'm a <span id="typed-text"></span></p>
+          <p class="hero-desc mt-3">ECE Student · AI/ML Explorer · Python Developer</p>
+          <div class="mt-4 d-flex gap-3 flex-wrap">
+            <a class="btn btn-hero-primary" href="https://github.com/AdityaMohanty374" target="_blank">
+              <i class="bi bi-github me-2"></i>GitHub
+            </a>
+            <a class="btn btn-hero-outline" href="https://linkedin.com" target="_blank">
+              <i class="bi bi-linkedin me-2"></i>LinkedIn
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-5" style="max-width: 860px;">
+
+    <section id="about" class="mb-5 fade-in">
+      <div class="section-card">
+        <div class="section-label">01</div>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-body mt-3">
+          Fourth-year Electronics and Communication Engineering student with strong interest in
+          <strong>AI/ML and Python development</strong>. Passionate about building intelligent systems
+          and turning complex technical ideas into clear, compelling presentations.
+        </p>
+      </div>
+    </section>
+
+    <section id="details" class="mb-5">
+      <div class="row g-4">
+
+        <div class="col-md-6 fade-in">
+          <div class="section-card h-100">
+            <div class="section-label">02</div>
+            <h2 class="section-title">Details</h2>
+            <ul class="detail-list mt-3">
+              <li>
+                <span class="detail-icon"><i class="bi bi-person-fill"></i></span>
+                <div><span class="detail-key">Name</span><br>Aditya Mohanty</div>
+              </li>
+              <li>
+                <span class="detail-icon"><i class="bi bi-calendar3"></i></span>
+                <div><span class="detail-key">Age</span><br>21</div>
+              </li>
+              <li>
+                <span class="detail-icon"><i class="bi bi-geo-alt-fill"></i></span>
+                <div><span class="detail-key">Location</span><br>Bhubaneswar, Odisha</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="links" class="col-md-6 fade-in">
+          <div class="section-card h-100">
+            <div class="section-label">03</div>
+            <h2 class="section-title">Links</h2>
+            <div class="d-flex flex-column gap-3 mt-3">
+              <a href="https://github.com/AdityaMohanty374" target="_blank" class="link-card">
+                <i class="bi bi-github link-icon"></i>
+                <div>
+                  <div class="link-title">GitHub</div>
+                  <div class="link-sub">github.com/AdityaMohanty374</div>
+                </div>
+                <i class="bi bi-arrow-up-right ms-auto link-arrow"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" class="link-card">
+                <i class="bi bi-linkedin link-icon" style="color: #0a66c2;"></i>
+                <div>
+                  <div class="link-title">LinkedIn</div>
+                  <div class="link-sub">Connect with me</div>
+                </div>
+                <i class="bi bi-arrow-up-right ms-auto link-arrow"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills" class="mb-5 fade-in">
+      <div class="section-card">
+        <div class="section-label">04</div>
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid mt-3">
+          <div class="skill-pill"><i class="bi bi-filetype-py me-2"></i>Python</div>
+          <div class="skill-pill"><i class="bi bi-cpu me-2"></i>AI / ML</div>
+          <div class="skill-pill"><i class="bi bi-filetype-html me-2"></i>Frontend</div>
+          <div class="skill-pill"><i class="bi bi-filetype-js me-2"></i>JavaScript</div>
+          <div class="skill-pill"><i class="bi bi-broadcast-pin me-2"></i>ECE</div>
+          <div class="skill-pill"><i class="bi bi-easel2 me-2"></i>Presentations</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer-section text-center py-4">
+    <p class="mb-0">© 2025 <strong>Aditya Mohanty</strong> — Built with ❤️ &amp; Bootstrap</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
